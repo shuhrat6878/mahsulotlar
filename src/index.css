@@ -1,0 +1,45 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Roboto:ital,wght@0,100..900;1,100..900&family=Yellowtail&display=swap');
+
+@import "tailwindcss";
+
+:root {
+  --font-family: "Roboto", sans-serif;
+  --second-family: "Open Sans", sans-serif;
+  --third-family: "Yellowtail", sans-serif;
+  --font3: "Inter", sans-serif;
+
+  --color-black: #274c5b;
+  --color-white: #ffffff;
+}
+
+@theme inline {
+  
+
+  --font-family-primary: var(--font-family);
+  --font-family-secondary: var(--second-family);
+  --font-family-third: var(--third-family);
+  --font-family-inter: var(--font3);
+
+  
+
+  --color-box: var(--color-black);
+  --color-oq: var(--color-white);
+
+
+}
+
+
+.body{
+  font-family: "Roboto", sans-serif;
+  color: #274c5b
+}
+
+
+.container{
+  max-width: 1635px;
+  margin-right: auto;
+  margin-left: auto;
+  padding-left: 20px;
+  padding-right: 2px;
+
+}
